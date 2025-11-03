@@ -48,7 +48,7 @@ public class Application {
                 System.out.println("\n보너스 번호를 입력해 주세요.");
                 String inputBonusNumber = Console.readLine();
                 bonusNumber = parseNumber(inputBonusNumber);
-                validateBonusNumber(winningLotto, bonusNumber); // 범위, 당첨 번호와 중복 검증
+                validateBonusNumber(winningLotto, bonusNumber);
                 break;
             } catch (IllegalArgumentException e) {
                 outputView.printError(e.getMessage());
