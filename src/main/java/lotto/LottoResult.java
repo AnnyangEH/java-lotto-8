@@ -1,6 +1,6 @@
 package lotto;
 
-import java.util.EnumMap; // Enum에 최적화된 Map
+import java.util.EnumMap;
 import java.util.Map;
 
 public class LottoResult {
@@ -37,7 +37,6 @@ public class LottoResult {
         }
 
         double rate = (totalPrize / purchaseAmount) * 100.0;
-
         return Math.round(rate * 10.0) / 10.0;
     }
 }
