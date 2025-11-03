@@ -17,7 +17,7 @@ class LottoTest {
     }
 
     @Test
-    void DuplicateLotto_Test () {
+    void DuplicateLotto_Test() {
         List<Integer> numbers = List.of(1, 2, 3, 3, 4, 5);
 
         assertThatThrownBy(() -> new Lotto(numbers))
@@ -26,7 +26,7 @@ class LottoTest {
     }
 
     @Test
-    void WrongRangeOfLotto_Test () {
+    void WrongRangeOfLotto_Test() {
         List<Integer> numbers = List.of(0, 2, 3, 4, 5, 6);
 
         assertThatThrownBy(() -> new Lotto(numbers))
